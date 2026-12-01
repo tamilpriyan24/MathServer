@@ -32,6 +32,7 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+```
 Math.html
 
 <!DOCTYPE html>
@@ -133,6 +134,7 @@ urlpatterns = [
     path('areaofsurface/',views.surfacearea,name="areaofsurface"),
     path('',views.surfacearea,name="areaofsurfaceroot")
 ]
+```
 
 
 ## SERVER SIDE PROCESSING:
